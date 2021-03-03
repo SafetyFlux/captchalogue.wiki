@@ -2,7 +2,7 @@ The first step to understanding how this program works is by knowing the layout.
 
 ![Main Layout](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/ProgramLayoutMain.png)
 
-The most noticeable feature of the program is the captcha card in the middle. This might look different depending on the selected theme. On the card are 48 holes which can be toggled on or off (a.k.a. punched). These holes correspond to the code at the bottom of the screen (see Holes & Digits). The green button in the lower-right corner is the fill button and in the top right corner is the yellow randomize button. At the top of the window, there's a toolbar with dropdown menus labeled File, Options, and Help.
+The most noticeable feature of the program is the captcha card in the middle. This might look different depending on the selected theme. On the card are 48 holes which can be toggled on or off (a.k.a. punched). These holes correspond to the code at the bottom of the screen (see Holes and Digits). The green button in the lower-right corner is the fill button and in the top right corner is the yellow randomize button. At the top of the window, there's a toolbar with dropdown menus labeled File, Options, and Help.
 
 If alchemy is enabled, then the program window will become wider, giving room for the new cards and buttons.
 
