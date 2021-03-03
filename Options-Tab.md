@@ -8,7 +8,7 @@ The 'Toggle Grids' button does exactly what it says. It turns the grids on or of
 
 ![Grids Toggled On](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/GridsOn.png)
 
-The 'Toggle Other Operations' button toggles the XOR (^^), NAND (~&), NOR (~|), XNOR (~^), and NOT (~~) operations. If you don't want to bother with operations that don't appear in the official webcomic, you can disable them using this option.
+The 'Toggle Other Operations' button toggles the XOR (^^), NAND (\~&), NOR (\~|), XNOR (\~^), and NOT (\~\~) operations. If you don't want to bother with operations that don't appear in the official webcomic, you can disable them using this option.
 
 ![Other Operations Toggled On](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/FullAlchemization.png)
 
