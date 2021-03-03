@@ -18,6 +18,6 @@ XNOR (\~^) is the opposite of XOR, so just like the other two inverse operations
 
 NOT (~~) can be performed by placing a punched card over an unpunched one, then punching a hole wherever the first card isn't punched. It essentially reverses the holes, like such: ~~ 1 = 0; ~~ 0 = 1
 
-Here's a much more organized table demonstrating how the logic works.
+Here's a much more organized table demonstrating how the logic works:
 
 ![Alchemy Logic](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/AlchemyLogic.png)
