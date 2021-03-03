@@ -1,6 +1,6 @@
 The first step to understanding how this program works is by knowing the layout. This simulator has two layouts: one for a single card, and the other for an alchemy setup. Let's start with the default layout.
 
-![Main Layout](https://imgur.com/dAZbvI8)
+![Main Layout](https://github.com/SafetyFlux/captchalogue/blob/main/-%20Wiki%20Images%20-/ProgramLayoutAlchemy.png)
 
 (description)
 
