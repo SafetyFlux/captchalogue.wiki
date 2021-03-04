@@ -2,6 +2,7 @@ Features listed are placed under three categories. Those "Planned for the Next R
 
 **Planned for Next Release**:
 - Custom icon for the fill dialog box
+- Drop the readme file in favor of the GitHub wiki
 
 **Planned for an Unknown Release**:
 - More themes
