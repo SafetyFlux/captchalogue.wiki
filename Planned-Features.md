@@ -13,9 +13,9 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - Second card is grey with a symbol
   - Represents the concept of alchemy
 - More easter eggs
+- Keyboard shortcuts
 
 **Considered, but Not Planned**:
 - Grist calculator for alchemy
 - Dark mode
-- Keyboard shortcuts
 - Flipping the card over to reveal the captcha-styled code
