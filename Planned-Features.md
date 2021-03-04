@@ -7,7 +7,8 @@ Features listed are placed under three categories. Those "Planned for the Next R
 **Planned for an Unknown Release**:
 - More themes
   - Aspect themes
-- Slightly different theme functionality when alchemy is disabled
+  - Lunar sway themes
+- Slightly different theme functionality when alchemy is enabled
   - First card is colored with no symbol
   - Second card is grey with a symbol
   - Represents the concept of alchemy
