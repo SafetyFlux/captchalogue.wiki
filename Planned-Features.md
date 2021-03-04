@@ -1,4 +1,4 @@
-Features listed are placed under three categories. Those "Planned for the Next Release" are going to be added in the next major release. Those "Planned for an Unknown Release" are going to be added eventually, but there's no confirmation on when they will. Those "Considered, but Not Planned" might be added, but the plans aren't set in stone yet.
+Features listed are placed under three categories. Those "Planned for the Next Release" are going to be added in the next major release. Those "Planned for an Unknown Release" are going to be added eventually, but there's no confirmation on when they will. Those "Considered, but Not Planned" might be added, but it isn't official.
 
 **Planned for Next Release**:
 - Custom icon for the fill dialog box
