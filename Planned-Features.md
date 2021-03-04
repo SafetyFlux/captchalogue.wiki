@@ -18,3 +18,4 @@ Features listed are placed under three categories. Those "Planned for the Next R
 - Grist calculator for alchemy
 - Dark mode
 - Keyboard shortcuts
+- Flipping the card over to reveal the captcha-styled code
