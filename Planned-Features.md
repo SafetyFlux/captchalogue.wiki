@@ -17,3 +17,4 @@ Features listed are placed under three categories. Those "Planned for the Next R
 **Considered, but Not Planned**:
 - Grist calculator for alchemy
 - Dark mode
+- Keyboard shortcuts
