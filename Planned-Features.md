@@ -19,3 +19,4 @@ Features listed are placed under three categories. Those "Planned for the Next R
 - Grist calculator for alchemy
 - Dark mode
 - Flipping the card over to reveal the captcha-styled code
+- Custom theme system (provide a color and a symbol)
