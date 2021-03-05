@@ -3,6 +3,7 @@ Features listed are placed under three categories. Those "Planned for the Next R
 **Planned for Next Release**:
 - Custom icon for the fill dialog box
 - Drop the readme file in favor of the GitHub wiki
+- Keyboard shortcuts
 
 **Planned for an Unknown Release**:
 - More themes
@@ -13,7 +14,6 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - Second card is grey with a symbol
   - Represents the concept of alchemy
 - More easter eggs
-- Keyboard shortcuts
 
 **Considered, but Not Planned**:
 - Grist calculator for alchemy
