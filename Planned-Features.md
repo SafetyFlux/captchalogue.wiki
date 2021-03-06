@@ -11,7 +11,8 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - Second card is grey with a symbol
   - Represents the concept of alchemy
 - More themes
-  - Retro lunar sway themes (pixelized symbols)
+  - Retro lunar sway (pixelized symbols)
+  - Modus types
 - More easter eggs
 
 **Considered, but Not Planned**:
