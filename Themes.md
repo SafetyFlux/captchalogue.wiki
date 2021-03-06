@@ -27,6 +27,22 @@ The current themes are as follows:
   - Purple (Gamzee)
   - Violet (Eridan)
   - Fuchsia (Feferi)
+- Aspects
+  - Space
+  - Time
+  - Breath
+  - Blood
+  - Mind
+  - Heart
+  - Light
+  - Void
+  - Life
+  - Doom
+  - Hope
+  - Rage
+- Lunar Sways
+  - Prospit
+  - Derse
 - Special
   - Special (Caliborn)
   - Special (Calliope)
