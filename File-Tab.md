@@ -16,4 +16,4 @@ If alchemy is enabled, you can select multiple files.
 
 ![Load Two Codes](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/LoadTwoCodes.png)
 
-Although the intent is for you to select two files, there's no limit to how many you can select. If you select one text file, that code will be loaded as both alchemy codes. If you select two or more cards, the first two are loaded as the first and second  alchemy codes. This essentially keeps the program from crashing if you don't know what you're doing. The file prompt filters only .txt files, so an incorrect filetype can't be loaded, either.
+Although the intent is for you to select two files, there's no limit to how many you can select in the prompt. If you select a number of files other than two, an error message will pop up and you'll be allowed to reselect your files. This essentially keeps the program from crashing if you don't know what you're doing. The file prompt filters only .txt files, so an incorrect filetype can't be loaded, either.
