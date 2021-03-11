@@ -7,6 +7,7 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - Ctrl + R: Randomize all codes
   - Ctrl + Z: Save first (top) alchemy code
   - Ctrl + X: Save second (bottom) alchemy code
+- Format the shortcut menu into columns
 
 **Planned for an Unknown Release**:
 - Slightly different theme functionality when alchemy is enabled
