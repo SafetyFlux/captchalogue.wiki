@@ -4,6 +4,7 @@ Features listed are placed under three categories. Those "Planned for the Next R
 - Ability to save either alchemy code
 - More shortcuts
   - Ctrl + Shift + N: Reset codes without showing a confirmation prompt
+  - Ctrl + R: Randomize all codes
   - Ctrl + Z: Save first alchemy code
   - Ctrl + X: Save second alchemy code
 
