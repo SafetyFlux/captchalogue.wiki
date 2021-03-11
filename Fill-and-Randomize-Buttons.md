@@ -2,6 +2,6 @@ The fill buttons, shown as green squares with the "<" symbol inside, allow the u
 
 ![Fill Dialog Box](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/FillDialog.png)
 
-If the user input isn't 8 characters long, the code won't be changed. Using any invalid characters will still change the code, but the corresponding holes will appear as if that digit were 0.
+If the user input isn't eight characters long or any invalid characters are included in the code, an error message will pop up and you'll be allowed to re-enter a code.
 
 The randomize buttons are shown as yellow squares with the letter "R" inside for the alchemy cards and as a yellow rectangle with "RAND" inside for the main card. Each button randomizes the corresponding code.
