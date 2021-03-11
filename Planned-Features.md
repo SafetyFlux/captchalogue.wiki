@@ -1,6 +1,11 @@
 Features listed are placed under three categories. Those "Planned for the Next Release" are going to be added in the next major release (and very rarely a minor release). Those "Planned for an Unknown Release" are going to be added eventually, but there's no confirmation on when they will. Those "Considered, but Not Planned" might be added, but it isn't official.
 
 **Planned for Next Release**:
+- Ability to save either alchemy code
+- More shortcuts
+  - Ctrl + Shift + N: Reset codes without showing a confirmation prompt
+  - Ctrl + Z: Save first alchemy code
+  - Ctrl + X: Save second alchemy code
 
 **Planned for an Unknown Release**:
 - Slightly different theme functionality when alchemy is enabled
@@ -17,3 +22,4 @@ Features listed are placed under three categories. Those "Planned for the Next R
 - Dark mode
 - Flipping the card over to reveal the captcha-styled code
 - Custom theme system (user provides a color and a symbol)
+- Ability to save an entire alchemy or code set
