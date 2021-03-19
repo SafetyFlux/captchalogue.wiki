@@ -4,7 +4,7 @@ Pressing the 'New' button will bring up a dialog box asking if you want to reset
 
 ![Reset Codes](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/ResetCodes.png)
 
-The 'Save' button first asks you for a filename. Once it has been set, the main code will be saved to a text file with the given name, under the 'saves' directory. If such a directory doesn't exist, it will be created automatically upon first saving a code.
+The 'Save' dropdown gives three options: Main Code, Alchemy Code (Top), and Alchemy Code (Bottom). Each of these correspond to one of the codes. Once you select one of these, a dialog box first asks you for a filename. Once it has been set, whichever code you selected will be saved to a text file with the given name, under the 'saves' directory. If such a directory doesn't exist, it will be created automatically upon first saving a code.
 
 ![Save Code](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/SaveCode.png)
 
