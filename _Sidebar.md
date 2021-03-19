@@ -17,3 +17,5 @@
 [Help Tab](https://github.com/SafetyFlux/captchalogue/wiki/Help-Tab)
 
 [Planned Features](https://github.com/SafetyFlux/captchalogue/wiki/Planned-Features)
+
+[Version History](https://github.com/SafetyFlux/captchalogue/wiki/Version-History)
