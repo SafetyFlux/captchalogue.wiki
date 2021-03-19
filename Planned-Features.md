@@ -8,6 +8,7 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - Ctrl + Z: Save first (top) alchemy code
   - Ctrl + X: Save second (bottom) alchemy code
 - Format the shortcut menu into columns
+- More easter eggs
 
 **Planned for an Unknown Release**:
 - Slightly different theme functionality when alchemy is enabled
@@ -17,7 +18,7 @@ Features listed are placed under three categories. Those "Planned for the Next R
 - More themes
   - Retro lunar sway (pixelized symbols)
   - Modus types
-- More easter eggs
+- Even more easter eggs
 
 **Considered, but Not Planned**:
 - Grist calculator for alchemy
