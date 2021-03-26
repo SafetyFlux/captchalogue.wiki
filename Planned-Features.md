@@ -12,6 +12,7 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - Retro lunar sway (pixelized symbols)
   - Modus types
 - Even more easter eggs
+- Card printing
 
 **Considered, but Not Planned**:
 - Grist calculator for alchemy
