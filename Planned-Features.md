@@ -8,13 +8,13 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - First card is colored with no symbol
   - Second card is grey with a symbol
   - Represents the concept of alchemy
+- Card Printing
 
 **Planned for an Unknown Release**:
 - More themes
   - Retro lunar sway (pixelized symbols)
   - Modus types
 - Even more easter eggs
-- Card printing
 
 **Considered, but Not Planned**:
 - Grist calculator for alchemy
