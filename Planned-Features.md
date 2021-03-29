@@ -8,7 +8,6 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - First card is colored with no symbol
   - Second card is grey with a symbol
   - Represents the concept of alchemy
-- Card Printing
 
 **Planned for an Unknown Release**:
 - More themes
@@ -22,3 +21,4 @@ Features listed are placed under three categories. Those "Planned for the Next R
 - Flipping the card over to reveal the captcha-styled code
 - Custom theme system (user provides a color and a symbol)
 - Ability to save an entire alchemy or code set
+- Card Printing
