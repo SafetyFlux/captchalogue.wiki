@@ -98,8 +98,14 @@ Ever since I created the ability to load codes, I felt like the program's method
 
 I was hesitant on releasing this version, since I wanted to add more, but I decided to just put it out. All text in the program besides window titles and the entire load dialog box had been changed to the Courier font. Since window titles are handled by the Windows operating system, there was nothing I could do about this. I also added more shortcuts and a new easter egg. Fun fact: I initially tried to add said easter egg to version 1.0-dev2, but I couldn't get it to work. After having a breakthrough and finding a better way to do, I was finally able to add it in. Unfortunately, I can't divulge what that is, aside from vague hinting.
 
-**Version 1.3.1 (Current)**
+**Version 1.3.1**
 
 ![Version 1.3.1](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/HistoryV1_3_1.png)
 
 This version was released a mere minutes after 1.3. While I was collecting pictures to update the wiki with, I realized that the fill dialog box wouldn't close when the 'Cancel' button was pressed. I quickly reopened my IDE, fixed the issue, and put together this release.
+
+**Version 1.3.2 (Current)
+
+![Version 1.3.2](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/HistoryV1_3_2.PNG)
+
+In this version, I finally implemented a change suggested to me by Detective a while back. As shown, each alchemy card holds a different component of the main card's theme. The top has the color while the bottom has the symbol. While making this change, I added a method that could resize images. This not only prevented me from needing to create small versions of every symbol, but also allowed me to delete the smaller card assets. I always felt like they were a waste of space, so I wanted to deal with this as soon as I figured out how. A few smaller things were also tweaked, such as the variable used to track the active operation.
