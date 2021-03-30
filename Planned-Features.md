@@ -1,7 +1,7 @@
 Features listed are placed under three categories. Those "Planned for the Next Release" are going to be added in the next major release (though sometimes in a minor release). Those "Planned for an Unknown Release" are going to be added eventually, but there's no confirmation on when they will. Those "Considered, but Not Planned" might be added, but it isn't official.
 
 **Planned for Next Release**:
-
+- Insert a failsafe for loading the options.json file from a previous version
 
 **Planned for an Unknown Release**:
 - More themes
