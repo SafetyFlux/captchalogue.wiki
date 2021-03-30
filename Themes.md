@@ -2,7 +2,7 @@ The first item under 'Options' in the toolbar is 'Themes', where the card theme 
 
 ![Change Theme](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/ChangeTheme.png)
 
-Themes are categorized by type, and each comes with a card color and symbol. If the 'Toggle Symbol' button is pressed, the symbol will be turned on or off. The symbol only appears in the center of the main card, though the color is applied to all three.
+Themes are categorized by type, and each comes with a card color and symbol. If the 'Toggle Symbol' button is pressed, the symbol will be turned on or off. The symbol appears on the main card and the bottom card, while the color appears on the main card and the top card.
 
 The current themes are as follows:
 - Humans
