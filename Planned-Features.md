@@ -14,13 +14,16 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - Retro lunar sway (pixelized symbols)
   - Modus types
 - Even more easter eggs
+- Saving the card as an image
+  - Unpunched holes don't show an outline
+  - The user selects an image for the background
+  - The theme of the card can be selected, or it can use the default color
+- Ability to save an entire alchemy or code set
+  - Would likely use its own extension
+  - Still a text file
 
 **Considered, but Not Planned**:
 - Grist calculator for alchemy
 - Dark mode
 - Flipping the card over to reveal the captcha-styled code
 - Custom theme system (user provides a color and a symbol)
-- Ability to save an entire alchemy or code set
-  - Would likely use its own extension
-  - Still a text file
-- Card printing
