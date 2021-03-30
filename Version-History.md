@@ -104,7 +104,7 @@ I was hesitant on releasing this version, since I wanted to add more, but I deci
 
 This version was released a mere minutes after 1.3. While I was collecting pictures to update the wiki with, I realized that the fill dialog box wouldn't close when the 'Cancel' button was pressed. I quickly reopened my IDE, fixed the issue, and put together this release.
 
-**Version 1.3.2 (Current)
+**Version 1.3.2 (Current)**
 
 ![Version 1.3.2](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/HistoryV1_3_2.PNG)
 
