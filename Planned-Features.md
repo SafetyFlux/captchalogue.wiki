@@ -21,4 +21,6 @@ Features listed are placed under three categories. Those "Planned for the Next R
 - Flipping the card over to reveal the captcha-styled code
 - Custom theme system (user provides a color and a symbol)
 - Ability to save an entire alchemy or code set
-- Card Printing
+  - Would likely use its own extension
+  - Still a text file
+- Card printing
