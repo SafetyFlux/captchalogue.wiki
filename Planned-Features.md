@@ -8,11 +8,11 @@ Features listed are placed under three categories. Those "Planned for the Next R
 - Ability to save an entire alchemy or code set
   - Would likely use its own extension
   - Still a text file
-- More themes
+- The following themes:
   - Modus types
 
 **Planned for an Unknown Release**:
-- Even more easter eggs
+- More easter eggs
 - Custom theme system (user provides a color and a symbol)
 
 **Considered, but Not Planned**:
