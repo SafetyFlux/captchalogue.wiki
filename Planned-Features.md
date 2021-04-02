@@ -9,7 +9,6 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - Would likely use its own extension
   - Still a text file
 - More themes
-  - Retro lunar sway (pixelized symbols)
   - Modus types
 
 **Planned for an Unknown Release**:
