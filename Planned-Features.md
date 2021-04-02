@@ -1,13 +1,6 @@
 Features listed are placed under three categories. Those "Planned for the Next Release" are going to be added in the next major release (though sometimes in a minor release). Those "Planned for an Unknown Release" are going to be added eventually, but there's no confirmation on when they will. Those "Considered, but Not Planned" might be added, but it isn't official.
 
 **Planned for Next Release**:
-
-
-**Planned for an Unknown Release**:
-- More themes
-  - Retro lunar sway (pixelized symbols)
-  - Modus types
-- Even more easter eggs
 - Saving the card as an image
   - Unpunched holes don't show an outline
   - The user selects an image for the background
@@ -15,6 +8,12 @@ Features listed are placed under three categories. Those "Planned for the Next R
 - Ability to save an entire alchemy or code set
   - Would likely use its own extension
   - Still a text file
+
+**Planned for an Unknown Release**:
+- More themes
+  - Retro lunar sway (pixelized symbols)
+  - Modus types
+- Even more easter eggs
 
 **Considered, but Not Planned**:
 - Grist calculator for alchemy
