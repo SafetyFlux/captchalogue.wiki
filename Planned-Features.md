@@ -8,15 +8,15 @@ Features listed are placed under three categories. Those "Planned for the Next R
 - Ability to save an entire alchemy or code set
   - Would likely use its own extension
   - Still a text file
-
-**Planned for an Unknown Release**:
 - More themes
   - Retro lunar sway (pixelized symbols)
   - Modus types
+
+**Planned for an Unknown Release**:
 - Even more easter eggs
+- Custom theme system (user provides a color and a symbol)
 
 **Considered, but Not Planned**:
 - Grist calculator for alchemy
 - Dark mode
 - Flipping the card over to reveal the captcha-styled code
-- Custom theme system (user provides a color and a symbol)
