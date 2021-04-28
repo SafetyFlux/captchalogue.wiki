@@ -14,7 +14,6 @@ Features listed are placed under three categories. Those "Planned for the Next R
 **Planned for an Unknown Release**:
 - More easter eggs
 - Custom theme system (user provides a color and a symbol)
-- (Separate) Web-Based Version in Javascript
 
 **Considered, but Not Planned**:
 - Grist calculator for alchemy
