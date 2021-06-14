@@ -96,7 +96,7 @@ Ever since I created the ability to load codes, I felt like the program's method
 
 ![Version 1.3](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/HistoryV1_3.png)
 
-I was hesitant on releasing this version, since I wanted to add more, but I decided to just put it out. All text in the program besides window titles and the entire load dialog box had been changed to the Courier font. Since window titles are handled by the Windows operating system, there was nothing I could do about this. I also added more shortcuts and a new easter egg. Fun fact: I initially tried to add said easter egg to version 1.0-dev2, but I couldn't get it to work. After having a breakthrough and finding a better way to do, I was finally able to add it in. Unfortunately, I can't divulge what that is, aside from vague hinting.
+I was hesitant on releasing this version, since I wanted to add more, but I decided to just put it out. All text in the program besides window titles and the entire load dialog box had been changed to the Courier font. Since window titles are handled by the Windows operating system, there was nothing I could do about this. I also added more shortcuts and a new easter egg. Fun fact: I initially tried to add said easter egg to version 1.0-dev2, but I couldn't get it to work. After having a breakthrough and finding a better way to do it, I was finally able to add it in. Unfortunately, I can't divulge what that is, aside from vague hinting.
 
 **Version 1.3.1**
 
