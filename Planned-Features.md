@@ -14,6 +14,7 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - Modus types
 - Removal of the incomplete "???" feature
   - Previously secret themes are available in the Themes menu
+  - Secret themes are bundled with Lunar Sways in a 'Miscellaneous' category
 
 **Planned for an Unknown Release**:
 - N/A
