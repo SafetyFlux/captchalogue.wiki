@@ -9,7 +9,7 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - The user selects an image for the background
   - The theme of the card can be selected, or it can use the default color
   - Images are saved in the "saves" folder
-- Card images will no longer have white backgrounds
+- Card images no longer have white backgrounds
 - The following themes:
   - Modus types
 - Removal of the incomplete "???" feature
