@@ -12,13 +12,11 @@ Features listed are placed under three categories. Those "Planned for the Next R
 - Card images will no longer have white backgrounds
 - The following themes:
   - Modus types
+- Removal of the incomplete "???" feature
+  - Previously secret themes are available in the Themes menu
 
 **Planned for an Unknown Release**:
-- More easter eggs
-- Custom theme system (user provides a color and a symbol)
+- N/A
 
 **Considered, but Not Planned**:
-- Grist calculator for alchemy
-- Dark mode
-- Flipping the card over to reveal the captcha-styled code
-- (Separate) Mobile Version on Android
+- N/A
