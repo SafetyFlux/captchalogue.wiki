@@ -4,16 +4,32 @@ Pressing the 'New' button will bring up a dialog box asking if you want to reset
 
 ![Reset Codes](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/ResetCodes.png)
 
-The 'Save' dropdown gives three options: Main Code, Alchemy Code (Top), and Alchemy Code (Bottom). Each of these correspond to one of the codes. Once you select one of these, a dialog box first asks you for a filename. Once it has been set, whichever code you selected will be saved to a text file with the given name, under the 'saves' directory. If such a directory doesn't exist, it will be created automatically upon first saving a code.
+The 'Save Card as Image' button does exactly what it says: it saves the main card as an image.
 
-![Save Code](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/SaveCode.png)
+![Save Button](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/SaveReady.png)
 
-The 'Load' button brings up a file prompt in the 'saves' folder. However, it loads differently depending on whether alchemy is enabled or not. If it isn't, you're allowed to select one text file, which is loaded as the main code.
+Clicking on this will first bring up a file selection menu, where you can select an image (PNG or JPG) to use as the symbol. This starts in the program's 'images' directory. Clicking 'Cancel' will leave the symbol blank.
 
-![Load One Code](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/LoadOneCode.png)
+![Choose Symbol](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/SaveSymbol.png)
 
-If alchemy is enabled, you can select multiple files.
+Next, you'll be prompted for a filename. Clicking 'Cancel' this time will set the filename to "card" by default.
 
-![Load Two Codes](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/LoadTwoCodes.png)
+![Choose Filename](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/SaveFilename.png)
 
-Although the intent is for you to select two files, there's no limit to how many you can select in the prompt. If you select a number of files other than two, an error message will pop up and you'll be allowed to reselect your files. This essentially keeps the program from crashing if you don't know what you're doing. The file prompt filters only .txt files, so an incorrect filetype can't be loaded, either.
+In order to confirm the saved image is what you want, a preview is shown.
+
+![Card Preview](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/SavePreview.png)
+
+Once 'Save' is selected, a dialog box confirms the action.
+
+![Save Confirmation](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/SaveConfirm.png)
+
+If you select 'Cancel', the process will be canceled and a dialog box will let you know.
+
+![Save Cancellation](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/SaveCancel.png)
+
+If you look in your 'saves' folder, you should find the saved image. If no 'saves' folder exists, the program will make it for you.
+
+![Successful Save](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/SavedCard.png)
+
+This feature allows you to create images of captchalogue cards with the desired holes and symbol. The saved image also has no background, so the top right corner shouldn't be a problem.
