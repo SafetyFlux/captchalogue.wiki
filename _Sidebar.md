@@ -10,7 +10,7 @@
 
 [File Tab](https://github.com/SafetyFlux/captchalogue/wiki/File-Tab)
 
-[Themes](https://github.com/SafetyFlux/captchalogue/wiki/Themes)
+[Themes Tab](https://github.com/SafetyFlux/captchalogue/wiki/Themes)
 
 [Options Tab](https://github.com/SafetyFlux/captchalogue/wiki/Options-Tab)
 
