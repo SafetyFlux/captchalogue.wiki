@@ -2,7 +2,7 @@ The second toolbar item is 'Themes', where the theme can be selected from a few 
 
 ![Change Theme](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/ChangeTheme.png)
 
-Themes are categorized by type, and each comes with a card color and symbol. The symbol can be toggled in the 'Options' menu. The symbol appears on the main card and the bottom card, while the color appears on the main card and the top card.
+Themes are categorized by type, and each comes with a card color and symbol. The symbol can be toggled in the '[Options](https://github.com/SafetyFlux/captchalogue/wiki/Options-Tab)' menu. The symbol appears on the main card and the bottom card, while the color appears on the main card and the top card.
 
 The current themes are as follows:
 - Humans
