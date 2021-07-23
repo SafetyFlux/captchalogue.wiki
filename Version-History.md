@@ -104,8 +104,14 @@ I was hesitant on releasing this version, since I wanted to add more, but I deci
 
 This version was released a mere minutes after 1.3. While I was collecting pictures to update the wiki with, I realized that the fill dialog box wouldn't close when the 'Cancel' button was pressed. I quickly reopened my IDE, fixed the issue, and put together this release.
 
-**Version 1.3.2 (Current)**
+**Version 1.3.2**
 
 ![Version 1.3.2](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/HistoryV1_3_2.PNG)
 
 In this version, I finally implemented a change suggested to me by Detective a while back. As shown, each alchemy card holds a different component of the main card's theme. The top has the color while the bottom has the symbol. While making this change, I added a method that could resize images. This not only prevented me from needing to create small versions of every symbol, but also allowed me to delete the smaller card assets. I always felt like they were a waste of space, so I wanted to deal with this as soon as I figured out how. A few smaller things were also tweaked, such as the variable used to track the active operation.
+
+**Version 1.4 (Current)**
+
+![Version 1.4](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/HistoryV1_4.png)
+
+The final major release of the Java edition of the Captcha Sim. This version removed standard save and load functionality, because let's be honest: who would ever need to go through a lengthy process to save or load a code when they could just insert it themselves using the fill feature? I also removed the '???' feature, since I no longer had plans to finish it. Due to this, the Cherub themes were clustered together with the Lunar Sway themes in a new 'Miscellaneous' category. Themes were given their own tab and the 'Toggle Symbol(s)' option was moved to the 'Options' menu. A few small tweaks were made to beautify the program. The biggest change here, however, was the new 'Save Card as Image' feature. The main card could now be saved as an image, using the current theme and holes, as well as a user-selected symbol and filename. This image would be saved in the 'saves' folder.
