@@ -10,7 +10,6 @@ Features listed are placed under three categories. Those "Planned for the Next R
   - The theme of the card can be selected, or it can use the default color
   - Images are saved in the "saves" folder
 - Card images no longer have white backgrounds
-- New miscellaneous themes
 - Removal of the incomplete "???" feature
   - Previously secret themes are available in the Themes menu
   - Secret themes are bundled with Lunar Sways in a "Miscellaneous" category
