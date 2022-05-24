@@ -38,7 +38,7 @@ Another minor update. Alchemy button functionality changed a little and a major 
 
 ![Version 0.4](https://github.com/SafetyFlux/SafetyFlux/blob/main/wikimg/captchalogue/HistoryV0_4.png)
 
-An exciting change, for sure. A friend of mine offered to create a new card asset, one which looked better and could easily be customized. This paved the way for themes, which subsequently led to the 'COLOR' button being changed to 'OPTIONS'. This held the options to change the theme, view a small about page, and the '???' button, which didn't actually do anything at this time. The program window was also sized down to fit on smaller screens. The main reason for this, I admit, was because the workstation I used when I first created the Captcha Sim was a PC, and I've since switched to a laptop. The full window couldn't be seen on just my laptop screen, and I'd have to use a second, much bigger screen.
+An exciting change, for sure. A friend of mine offered to create a new card asset, one which looked better and could easily be customized. This paved the way for themes, which subsequently led to the 'COLOR' button being changed to 'OPTIONS'. This held the options to change the theme, view a small about page, and the '???' button, which didn't actually do anything at this time. The program window was also sized down to fit on smaller screens. The main reason for this, I admit, was because the workstation I used when I first created the Captcha Sim was a desktop computer, and I've since switched to a laptop. The full window couldn't be seen on just my laptop screen, and I'd have to use a second, much bigger screen.
 
 **Version 0.5**
 
